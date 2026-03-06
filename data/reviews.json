@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "name": "Николай",
+      "title": "Прекрасная работа!",
+      "text": "Спасибо за отличную работу! Все сделано быстро и качественно. Буду рекомендовать друзьям и коллегам.",
+      "date": "13.01.2025"
+    },
+    {
+      "name": "Alice Chen",
+      "title": "Great work on FEMC!",
+      "text": "The new design looks amazing! Very clean and modern. The performance improvements are noticeable. Keep up the great work!",
+      "date": "25.02.2025"
+    },
+    {
+      "name": "Max Kowalski",
+      "title": "Professional developer",
+      "text": "Worked together on several projects. Always delivers quality code on time. Highly recommend for any frontend tasks.",
+      "date": "10.01.2025"
+    },
+    {
+      "name": "Sarah Miller",
+      "title": "Excellent collaboration",
+      "text": "Great communication and technical skills. The portfolio site turned out better than expected. Will definitely work together again!",
+      "date": "05.03.2025"
+    }
+  ]
+}

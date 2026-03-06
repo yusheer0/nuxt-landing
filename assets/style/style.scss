@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap');
+
+@font-face {
+    font-family: 'Yandex Sans Bold';
+    src: url('/assets/fonts/YandexSansText-Bold.woff2') format('woff');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Yandex Sans Regular';
+    src: url('/assets/fonts/YandexSansText-Regular.woff') format('woff');
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+  /* ── Japanese pastel palette ── */
+  /* Base colors */
+  --color-primary: #1a1a1a;         /* тускло-черный */
+  --color-primary-light: #2a2a2a;   /* светлый тускло-черный */
+  --color-secondary: #ffedd0;       /* пастельный персиковый */
+
+  /* Pastel accent colors */
+  --pastel-peach: #ffedd0;          /* персиковый */
+  --pastel-red: #d46a6a;            /* тускло-красный */
+  --pastel-pink: #e8a4a4;           /* пастельно-розовый */
+  --pastel-cream: #fff5e6;          /* кремовый */
+  --pastel-sage: #a8c4a8;           /* пастельно-зеленый */
+  --pastel-lavender: #c4b8d4;       /* пастельно-лавандовый */
+
+  /* rgba helpers */
+  --pastel-peach-rgb: 255, 237, 208;
+  --pastel-red-rgb: 212, 106, 106;
+  --pastel-pink-rgb: 232, 164, 164;
+
+  /* card bg */
+  --card-bg: rgba(26, 26, 26, 0.95);
+
+  /* legacy aliases (kept for compatibility) */
+  --color-white: #ffedd0;
+  --color-gray: #9a8ab0;
+  --color-red: #d46a6a;
+  --color-purple: #c4b8d4;
+  --color-yellow: #ffedd0;
+  --color-sakura: #e8a4a4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+	box-sizing: border-box;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+	justify-content: center;
+  align-items: center;
+  color: var(--color-secondary);
+
+  @media (min-width: 1280px) and (max-width: 1900px) {
+    zoom: 0.75;
+  }
+}
+
+.logo {
+	width: fit-content;
+	height: 150px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 28px;
+}
